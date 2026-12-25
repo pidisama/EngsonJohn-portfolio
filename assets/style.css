@@ -3667,10 +3667,14 @@ body.menu-open {
     place-items: center;
     width: 42px;
     height: 42px;
-    border-radius: 11px;
+    border-radius: 999px;
     background: #edf2ff;
-    color: var(--blue);
-    font-size: 21px
+    color: var(--blue)
+    /*font-size: 21px*/
+  }
+
+  .project-row .project-mobile-icon img {
+    width: 100%;
   }
 
   .project-row .project-mobile-cta {
