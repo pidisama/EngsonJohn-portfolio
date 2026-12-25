@@ -3667,10 +3667,10 @@ body.menu-open {
     place-items: center;
     width: 42px;
     height: 42px;
-    border-radius: 999px;
+    border-radius: 999px !important;
+    overflow: hidden;
     background: #edf2ff;
     color: var(--blue)
-    /*font-size: 21px*/
   }
 
   .project-row .project-mobile-icon img {
